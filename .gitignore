@@ -1,0 +1,16 @@
+@"
+# Visual Studio
+.vs/
+*.user
+*.suo
+bin/
+obj/
+
+# PHP
+vendor/
+composer.lock
+
+# OS junk
+.DS_Store
+Thumbs.db
+"@ | Set-Content -Encoding ASCII .gitignore
